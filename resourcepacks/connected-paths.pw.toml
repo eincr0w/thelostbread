@@ -1,0 +1,13 @@
+name = "Connected Paths"
+filename = "Connected-Paths 26.4-26.4.1 v3.2.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Nyfj98b5/versions/naq4tmLz/Connected-Paths%2026.4-26.4.1%20v3.2.zip"
+hash-format = "sha512"
+hash = "28ffd063cdf530340ddaf9f85aef69057a71e92468073121b722a062aa158ac0a1783741789faba8a164b42b939a7605afaf6cde0432477a7ba6f86e67680b66"
+
+[update]
+[update.modrinth]
+mod-id = "Nyfj98b5"
+version = "naq4tmLz"

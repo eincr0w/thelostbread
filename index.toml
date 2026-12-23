@@ -1,2 +1,136 @@
 hash-format = "sha256"
-files = []
+
+[[files]]
+file = "mods/3dskinlayers.pw.toml"
+hash = "365f227f9158f6e3683e01bc535c85055b857d083b129de6d5b3ac2d89bdf7c6"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "2f2051025788edb8f8b1095312a76feef2c5a999be6753fb335fb8fb8b77ef5c"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "233c37455ef9abd79e988fa82f6e48039d4ffdc5c821f6cb49b4675e0cabd3e8"
+metafile = true
+
+[[files]]
+file = "mods/better-than-mending.pw.toml"
+hash = "9fa6ca1afa5b6b06ed5ac6706dc544206a57792d1fbaa3dddec59ea77d99b418"
+metafile = true
+
+[[files]]
+file = "mods/clumps.pw.toml"
+hash = "e73f46053253964f4be3776c18a06bfc439cc85b9c481217e95477f278c9d551"
+metafile = true
+
+[[files]]
+file = "mods/collective.pw.toml"
+hash = "fe15e838c0424744fa0009eead87bf4406587708ea80a4ce2a456504550ae826"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml"
+hash = "aad07f6496bbf478116eaa0e82fa7fbdd022ca755b392029193e1090d76716b3"
+metafile = true
+
+[[files]]
+file = "mods/enchantment-descriptions.pw.toml"
+hash = "79f142ef745a08c2df6037f00e3734cec860d46c55777987daa7631a4a435e07"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "f996947547f69eeda36f88b4d670cade34651c875e1b1ca39ea92a5fddad487c"
+metafile = true
+
+[[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "d3829bbeff5ab4d98970e1ceaec29536024f01d575fa816e15d31f8b0c9901cd"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "6111cc8a8cd9eb29f54bbdd81fa2c1ca9c7c2b6816e3936413a8efc822a312ca"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "3fdf765355d06d613ef3738bd7b9646442153d959525b11558e62f0e6483cd52"
+metafile = true
+
+[[files]]
+file = "mods/journeymap.pw.toml"
+hash = "e072dd5615baa4c58b2d7dc8d003266579130cfd9008122719c8983da2c49737"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "12efe9ec8ecd0601fa9cf75c05a990e66f670018f4bb01c13d85495ade2d179e"
+metafile = true
+
+[[files]]
+file = "mods/libjf.pw.toml"
+hash = "1e50c255ad5fbe70bd457fc4fae4dbd5e3455d5d3f28e014da3be90bbe1c968e"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "d691ecb683a75cc5d023c6826fee363ade32e39e236fdd130e9db909db4d2b76"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "9e06b2fb4e468b1d98296caea63877dda88da40127a197a8fa3191b9e6cec069"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "1204fdfb029409f0d60bde5227fafea43d030d7b50dffa8abeea612d16198906"
+metafile = true
+
+[[files]]
+file = "mods/prickle.pw.toml"
+hash = "e227bf1a040463bd722807ad008b7279b494978f295687d2cf3aaf13b6f553fa"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "a3a6060f386e5f5f8e3934e7863c22c25aa31621120f96e5d86128d0965fa750"
+metafile = true
+
+[[files]]
+file = "mods/respackopts.pw.toml"
+hash = "14af091183f36970ffd3c6d6d6020183fe1c5a9a4eb4f8f722375d339ba3542a"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "5c0e98a448107ea40787cad89ca66320d493999b7a4820b2b2c1712f81074aed"
+metafile = true
+
+[[files]]
+file = "mods/trashslot.pw.toml"
+hash = "ad34b8dc15495e0257677ccc94db2552b612a53334251c72242c2b56a3110328"
+metafile = true
+
+[[files]]
+file = "mods/tree-harvester.pw.toml"
+hash = "b6cf265fe7b434272cbea02e67d0dfa3af58a58bb554b28cdfaf097a627bc428"
+metafile = true
+
+[[files]]
+file = "mods/visual-workbench.pw.toml"
+hash = "05cffee0600baf8cb751e12496f2522e8aba70900942979323e448bbc0e853b1"
+metafile = true
+
+[[files]]
+file = "resourcepacks/connected-paths.pw.toml"
+hash = "641d952570915b595fe14ef5510897b09f6e3a9458634a9f0940ed21ed960602"
+metafile = true
+
+[[files]]
+file = "shaderpacks/bsl-shaders.pw.toml"
+hash = "5f41496957343eb8fe9926c4d17959f9eb3f81521ad165182fda69dee2090607"
+metafile = true
