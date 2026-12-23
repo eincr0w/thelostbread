@@ -126,8 +126,18 @@ hash = "05cffee0600baf8cb751e12496f2522e8aba70900942979323e448bbc0e853b1"
 metafile = true
 
 [[files]]
+file = "resourcepacks/connected-bricks.pw.toml"
+hash = "a1101bbb050b4be2c38788eddbe8058a23356737739582b51eedbfd761a86075"
+metafile = true
+
+[[files]]
 file = "resourcepacks/connected-paths.pw.toml"
 hash = "641d952570915b595fe14ef5510897b09f6e3a9458634a9f0940ed21ed960602"
+metafile = true
+
+[[files]]
+file = "resourcepacks/nautilus3d.pw.toml"
+hash = "8a2a3668fde67e09a0eb76e3caa6e81b3ce3a4e56cb06ef3a68e46648a4bd4d4"
 metafile = true
 
 [[files]]

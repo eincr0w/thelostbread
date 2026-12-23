@@ -1,0 +1,13 @@
+name = "Nautilus 3D"
+filename = "Nautilus3D-26.4.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/1MyOrwfu/versions/ZiTh9TUa/Nautilus3D-26.4.zip"
+hash-format = "sha512"
+hash = "67d242f63593134424d9b8794e737b67c870ad76c5814e10ca36ad692f5ce50c50d5afddbbb30784a45b818ca329bcccd59936f49e6a0019434e3390ae060ce5"
+
+[update]
+[update.modrinth]
+mod-id = "1MyOrwfu"
+version = "ZiTh9TUa"

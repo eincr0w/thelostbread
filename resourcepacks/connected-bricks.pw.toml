@@ -1,0 +1,13 @@
+name = "Connected Bricks"
+filename = "Connected-Bricks 26.4-26.4.1 v3.2.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/mnKF5Qd2/versions/bQp5XijE/Connected-Bricks%2026.4-26.4.1%20v3.2.zip"
+hash-format = "sha512"
+hash = "649247610d07eed023c037f34d6e049f703aefb6e283e90c234075b6db00254366926633fe3e5cdeefde9b0997f5af46b4c16c7e7065ad5afb29e8aadb0975a3"
+
+[update]
+[update.modrinth]
+mod-id = "mnKF5Qd2"
+version = "bQp5XijE"
