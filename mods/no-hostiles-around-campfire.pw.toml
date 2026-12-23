@@ -1,0 +1,13 @@
+name = "No Hostiles Around Campfire"
+filename = "nohostilesaroundcampfire-26.4.1-8.4.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/EJqeyaVz/versions/ADgAvbVP/nohostilesaroundcampfire-26.4.1-8.4.jar"
+hash-format = "sha512"
+hash = "21d36fd863777cd8593c9848e2c04d40087df1c0fbfc45e5d4f85799fa132d535162205ce7bf0d452fc08d64ed9316083e366acb733c5770f02844007e5fce35"
+
+[update]
+[update.modrinth]
+mod-id = "EJqeyaVz"
+version = "ADgAvbVP"

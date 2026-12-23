@@ -86,6 +86,11 @@ hash = "9e06b2fb4e468b1d98296caea63877dda88da40127a197a8fa3191b9e6cec069"
 metafile = true
 
 [[files]]
+file = "mods/no-hostiles-around-campfire.pw.toml"
+hash = "173c17d2ae935e9337a6a25ac4af63fc07879c082492de15839dd030cdab3f40"
+metafile = true
+
+[[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "1204fdfb029409f0d60bde5227fafea43d030d7b50dffa8abeea612d16198906"
 metafile = true
