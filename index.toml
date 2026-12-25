@@ -51,6 +51,11 @@ hash = "d3829bbeff5ab4d98970e1ceaec29536024f01d575fa816e15d31f8b0c9901cd"
 metafile = true
 
 [[files]]
+file = "mods/hdskins.pw.toml"
+hash = "3a8a010d0c3673556d83b27e4e025139de016d828fede99cd05740c91173a70c"
+metafile = true
+
+[[files]]
 file = "mods/iris.pw.toml"
 hash = "6111cc8a8cd9eb29f54bbdd81fa2c1ca9c7c2b6816e3936413a8efc822a312ca"
 metafile = true

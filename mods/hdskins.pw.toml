@@ -1,0 +1,13 @@
+name = "HDSkins"
+filename = "hdskins-fabric-2.0.2+26.4.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8WrOOXkB/versions/16XjpjMi/hdskins-fabric-2.0.2%2B26.4.1.jar"
+hash-format = "sha512"
+hash = "5107d7a05cab867469a9aa1678ee2b46fd781311399574bd7ab876f3ea2373636d1769b8411134b7f47866bb48ab1f7d5c6991b705432fde9287814f3dcf0a7b"
+
+[update]
+[update.modrinth]
+mod-id = "8WrOOXkB"
+version = "16XjpjMi"
