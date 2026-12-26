@@ -1,0 +1,13 @@
+name = "Trading Post"
+filename = "tradingpost-v26.4.1-mc26.4.x+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8pcjMDgj/versions/iythuA6l/tradingpost-v26.4.1-mc26.4.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "3471a09d364f2731774c311bc3abfabe82b8d9d8d7a7e8ca6fe4b101a503785c43c3c366b037b6ebcff4f4ae688b3ccc2a48c10d62a9bba030d95e94c786d01c"
+
+[update]
+[update.modrinth]
+mod-id = "8pcjMDgj"
+version = "iythuA6l"

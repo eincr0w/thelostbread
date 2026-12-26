@@ -1,0 +1,13 @@
+name = "Leaves Be Gone"
+filename = "leavesbegone-v26.4.1-mc26.4.x+fabric.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/AVq17PqV/versions/j8FK2j1R/leavesbegone-v26.4.1-mc26.4.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "af3629a90a91fda6c4cfac679d9e8f9975a7806a51eaf218d06b226d615dd48167da9e949bea97bf24127a632f76b72e29612dc1ed0931723888d01ef8a96344"
+
+[update]
+[update.modrinth]
+mod-id = "AVq17PqV"
+version = "j8FK2j1R"

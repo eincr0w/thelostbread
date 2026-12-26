@@ -26,6 +26,11 @@ hash = "9fa6ca1afa5b6b06ed5ac6706dc544206a57792d1fbaa3dddec59ea77d99b418"
 metafile = true
 
 [[files]]
+file = "mods/carry-on.pw.toml"
+hash = "e4a577e3cf7035567316dd22f2e67a146942dc262e436ab7a937a5558135774b"
+metafile = true
+
+[[files]]
 file = "mods/clumps.pw.toml"
 hash = "e73f46053253964f4be3776c18a06bfc439cc85b9c481217e95477f278c9d551"
 metafile = true
@@ -41,6 +46,16 @@ hash = "aad07f6496bbf478116eaa0e82fa7fbdd022ca755b392029193e1090d76716b3"
 metafile = true
 
 [[files]]
+file = "mods/easy-anvils.pw.toml"
+hash = "5c075c3a53ab1dca84fe5316790f99323667095b3edb98cbf174dff956980b0c"
+metafile = true
+
+[[files]]
+file = "mods/easy-magic.pw.toml"
+hash = "b1e6cc93dbc6ca6c54573b4fd3d5fbf96bd2236095e4f7ae3a9b79e28ce8df3b"
+metafile = true
+
+[[files]]
 file = "mods/enchantment-descriptions.pw.toml"
 hash = "79f142ef745a08c2df6037f00e3734cec860d46c55777987daa7631a4a435e07"
 metafile = true
@@ -48,6 +63,11 @@ metafile = true
 [[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "f996947547f69eeda36f88b4d670cade34651c875e1b1ca39ea92a5fddad487c"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
@@ -66,6 +86,11 @@ hash = "6111cc8a8cd9eb29f54bbdd81fa2c1ca9c7c2b6816e3936413a8efc822a312ca"
 metafile = true
 
 [[files]]
+file = "mods/jade.pw.toml"
+hash = "f3fc83957ab90eb829f9a15e7399a17f98842e03507bde78b0e0ef1daf5866fa"
+metafile = true
+
+[[files]]
 file = "mods/jei.pw.toml"
 hash = "3fdf765355d06d613ef3738bd7b9646442153d959525b11558e62f0e6483cd52"
 metafile = true
@@ -78,6 +103,11 @@ metafile = true
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
 hash = "12efe9ec8ecd0601fa9cf75c05a990e66f670018f4bb01c13d85495ade2d179e"
+metafile = true
+
+[[files]]
+file = "mods/leaves-be-gone.pw.toml"
+hash = "0ea9b7aec56e50182ab1372f413dd9c44d957bb0e88975897d2ea96d94289cdf"
 metafile = true
 
 [[files]]
@@ -136,8 +166,18 @@ hash = "ce6608af7bdeadf2d9b38a18a20618e0353c4c9880ae7784cb8ff47199cfdf7f"
 metafile = true
 
 [[files]]
+file = "mods/trading-post.pw.toml"
+hash = "e493e63f64cd701c7a048c8eecc8f4b7a52aff556753ee3d5e4513e859cbdc06"
+metafile = true
+
+[[files]]
 file = "mods/trashslot.pw.toml"
 hash = "ad34b8dc15495e0257677ccc94db2552b612a53334251c72242c2b56a3110328"
+metafile = true
+
+[[files]]
+file = "mods/travelersbackpack.pw.toml"
+hash = "dd8925a07ed6fb993000e9023f25d2a5fbf3bdd64d037b3e5f3a45ef9c51068c"
 metafile = true
 
 [[files]]
@@ -148,6 +188,16 @@ metafile = true
 [[files]]
 file = "mods/visual-workbench.pw.toml"
 hash = "05cffee0600baf8cb751e12496f2522e8aba70900942979323e448bbc0e853b1"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "82ab906b13ddca91868dc285709222d775797d77fc60375ec3f0fa973c9e2526"
+metafile = true
+
+[[files]]
+file = "mods/zoomify.pw.toml"
+hash = "7dfd5aa00203788fa3bd3b50dd5b4f464563278c3e9731f6e33183f1b05da574"
 metafile = true
 
 [[files]]
