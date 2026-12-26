@@ -116,8 +116,18 @@ hash = "14af091183f36970ffd3c6d6d6020183fe1c5a9a4eb4f8f722375d339ba3542a"
 metafile = true
 
 [[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "f28d04fb47f15af9fc3c13fc2637599b4faaf4b5a871c4c96194377c32d60128"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "5c0e98a448107ea40787cad89ca66320d493999b7a4820b2b2c1712f81074aed"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "ce6608af7bdeadf2d9b38a18a20618e0353c4c9880ae7784cb8ff47199cfdf7f"
 metafile = true
 
 [[files]]
