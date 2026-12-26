@@ -11,6 +11,11 @@ hash = "2f2051025788edb8f8b1095312a76feef2c5a999be6753fb335fb8fb8b77ef5c"
 metafile = true
 
 [[files]]
+file = "mods/armorvisibility.pw.toml"
+hash = "090715de589fa2306d06bc2ccfacbbc0b7c4955842e63c750d75f5905e11e494"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "233c37455ef9abd79e988fa82f6e48039d4ffdc5c821f6cb49b4675e0cabd3e8"
 metafile = true

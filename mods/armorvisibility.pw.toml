@@ -1,0 +1,13 @@
+name = "ArmorVisibility"
+filename = "armorvisibility-0.40.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/EMmA7E5Q/versions/c27fFSfQ/armorvisibility-0.40.2.jar"
+hash-format = "sha512"
+hash = "8c9743f77b04f71505664b3ab84f7243d62be5d8a28fb960f09551abdec67f87e19ccc1726f337cf7ccffc086639e21bf848fabad767297cc094d736100ebc01"
+
+[update]
+[update.modrinth]
+mod-id = "EMmA7E5Q"
+version = "c27fFSfQ"
