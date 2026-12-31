@@ -81,6 +81,11 @@ hash = "3a8a010d0c3673556d83b27e4e025139de016d828fede99cd05740c91173a70c"
 metafile = true
 
 [[files]]
+file = "mods/inventory-profiles-next.pw.toml"
+hash = "707219967d999d9bbfcdc62e7999f4eb6967f517d00a4ac9f2a1bf3cd81a5952"
+metafile = true
+
+[[files]]
 file = "mods/iris.pw.toml"
 hash = "6111cc8a8cd9eb29f54bbdd81fa2c1ca9c7c2b6816e3936413a8efc822a312ca"
 metafile = true
@@ -108,6 +113,11 @@ metafile = true
 [[files]]
 file = "mods/leaves-be-gone.pw.toml"
 hash = "0ea9b7aec56e50182ab1372f413dd9c44d957bb0e88975897d2ea96d94289cdf"
+metafile = true
+
+[[files]]
+file = "mods/libipn.pw.toml"
+hash = "e85e9715b503e3b6da2b1cbba759278151607d3589a161c26a1ba29bff853b3d"
 metafile = true
 
 [[files]]
