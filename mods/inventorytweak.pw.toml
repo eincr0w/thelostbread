@@ -1,0 +1,13 @@
+name = "InventoryTweak"
+filename = "inventorytweak-fabric-26.4-4.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/jGVzcXaf/versions/1loXQQ8C/inventorytweak-fabric-26.4-4.2.jar"
+hash-format = "sha512"
+hash = "59d4898b1e5d4b6e2f0d3918763f08533385342e39688fde2b6351affbba1a0e2252810c20ee0a69dfea03f5c51fc687cd370ac46eb7ed56cf4e2cfffc5163c3"
+
+[update]
+[update.modrinth]
+mod-id = "jGVzcXaf"
+version = "1loXQQ8C"
