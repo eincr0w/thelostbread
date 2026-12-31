@@ -6,11 +6,6 @@ hash = "365f227f9158f6e3683e01bc535c85055b857d083b129de6d5b3ac2d89bdf7c6"
 metafile = true
 
 [[files]]
-file = "mods/anvians-lib.pw.toml"
-hash = "326f9e62356a90313952a04ba7bb20f93f2974a09e0d9d5f873349be195c0196"
-metafile = true
-
-[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "2f2051025788edb8f8b1095312a76feef2c5a999be6753fb335fb8fb8b77ef5c"
 metafile = true
@@ -33,11 +28,6 @@ metafile = true
 [[files]]
 file = "mods/carry-on.pw.toml"
 hash = "e4a577e3cf7035567316dd22f2e67a146942dc262e436ab7a937a5558135774b"
-metafile = true
-
-[[files]]
-file = "mods/cloth-config.pw.toml"
-hash = "d1baa3277f105b145615790ea6c7f5ad57308a3c5480242dc4d25dfb33b6bfe9"
 metafile = true
 
 [[files]]
@@ -88,11 +78,6 @@ metafile = true
 [[files]]
 file = "mods/hdskins.pw.toml"
 hash = "3a8a010d0c3673556d83b27e4e025139de016d828fede99cd05740c91173a70c"
-metafile = true
-
-[[files]]
-file = "mods/inventorytweak.pw.toml"
-hash = "b02669f3403c67b8651975f476edddfce008b983c546ed441c560fff92f5472c"
 metafile = true
 
 [[files]]
