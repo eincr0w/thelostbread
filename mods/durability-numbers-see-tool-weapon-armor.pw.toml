@@ -1,0 +1,13 @@
+name = "Durability Numbers - See Tool, Weapon & Armor Durability on Items"
+filename = "durability-numbers-1.0.0-fabric-26.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "daf1bfde9e58095c19a22e199a5dff7a9e40dad1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10308613
+project-id = 1875145

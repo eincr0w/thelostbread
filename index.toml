@@ -56,6 +56,11 @@ hash = "aad07f6496bbf478116eaa0e82fa7fbdd022ca755b392029193e1090d76716b3"
 metafile = true
 
 [[files]]
+file = "mods/durability-numbers-see-tool-weapon-armor.pw.toml"
+hash = "943cc194e6fef6e446c49e77b9d91a3bff03b6ccabdfaaad59e5ccd18de994dd"
+metafile = true
+
+[[files]]
 file = "mods/easy-anvils.pw.toml"
 hash = "5c075c3a53ab1dca84fe5316790f99323667095b3edb98cbf174dff956980b0c"
 metafile = true
@@ -72,7 +77,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "f996947547f69eeda36f88b4d670cade34651c875e1b1ca39ea92a5fddad487c"
+hash = "eea4a4c4e31f60f0224a30e6c4c9cf3c17c87ada533e45abc5da347d9746ebfa"
 metafile = true
 
 [[files]]
@@ -223,11 +228,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/connected-paths.pw.toml"
 hash = "641d952570915b595fe14ef5510897b09f6e3a9458634a9f0940ed21ed960602"
-metafile = true
-
-[[files]]
-file = "resourcepacks/fresh-animations.pw.toml"
-hash = "cfc5f77310fc0eec1536c849cff56c796beb3a76e776c115c0c171a41bee4d1e"
 metafile = true
 
 [[files]]
