@@ -31,6 +31,16 @@ hash = "e4a577e3cf7035567316dd22f2e67a146942dc262e436ab7a937a5558135774b"
 metafile = true
 
 [[files]]
+file = "mods/clientsort.pw.toml"
+hash = "78210a8d4cf14a42752f7da0408548f3bf8be3a9b971e9b13e97882437d2e9ae"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "d1baa3277f105b145615790ea6c7f5ad57308a3c5480242dc4d25dfb33b6bfe9"
+metafile = true
+
+[[files]]
 file = "mods/clumps.pw.toml"
 hash = "e73f46053253964f4be3776c18a06bfc439cc85b9c481217e95477f278c9d551"
 metafile = true
@@ -216,6 +226,11 @@ hash = "641d952570915b595fe14ef5510897b09f6e3a9458634a9f0940ed21ed960602"
 metafile = true
 
 [[files]]
+file = "resourcepacks/fresh-animations.pw.toml"
+hash = "cfc5f77310fc0eec1536c849cff56c796beb3a76e776c115c0c171a41bee4d1e"
+metafile = true
+
+[[files]]
 file = "resourcepacks/nautilus3d.pw.toml"
 hash = "8a2a3668fde67e09a0eb76e3caa6e81b3ce3a4e56cb06ef3a68e46648a4bd4d4"
 metafile = true
@@ -223,4 +238,9 @@ metafile = true
 [[files]]
 file = "shaderpacks/bsl-shaders.pw.toml"
 hash = "5f41496957343eb8fe9926c4d17959f9eb3f81521ad165182fda69dee2090607"
+metafile = true
+
+[[files]]
+file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
+hash = "d11a89ab948959b0a59f087f67fb9bced1dfdacab7f2917aaad9cbb18cee1272"
 metafile = true
